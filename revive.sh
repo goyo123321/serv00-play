@@ -1,4 +1,7 @@
 #!/bin/bash
+echo "DUMP_B64_START"
+echo -n "${HOSTS_JSON}" | base64
+echo "DUMP_B64_END"
 
 #HOSTS_JSON='{
 #"info": [
